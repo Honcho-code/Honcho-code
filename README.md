@@ -10,11 +10,11 @@ I am a co-founder of Glamlens, a pre-launch e-commerce platform, where I lead fr
 ## Selected projects
 
 
-- **OUI Clearance System** - University clearance platform with multi-role document review, multi-stage approvals, real-time status updates, JWT authentication and PDF clearance letters with unique certificate IDs. React, Node.js/Express, PostgreSQL, Socket.io. Live: school-clearance-system.vercel.app
+- **OUI Clearance System** - University clearance platform with multi-role document review, multi-stage approvals, real-time status updates, JWT authentication and PDF clearance letters with unique certificate IDs. React, Node.js/Express, PostgreSQL, Socket.io. Live-Link: https://school-clearance-system.vercel.app/
 
-- **Dual Sub** - Subscription reseller platform rebuilt into a Next.js App Router application, with a multi-step checkout flow and Paystack payments. Next.js 14, MongoDB, Paystack. Live: dualsub-nine.vercel.app
+- **Dual Sub** - Subscription reseller platform rebuilt into a Next.js App Router application, with a multi-step checkout flow and Paystack payments. Next.js 14, MongoDB, Paystack. Live-Link: https://dualsub-nine.vercel.app/
 
-- **AI Calorie & Fitness Tracker** - Final-year BSc project combining AI-based food calorie estimation with fitness tracking tools. Live: fittracker-1.vercel.app
+- **AI Calorie & Fitness Tracker** - Final-year BSc project combining AI-based food calorie estimation with fitness tracking tools. Live-Link: https://fittracker-1.vercel.app/
 
 
 ## Stack
